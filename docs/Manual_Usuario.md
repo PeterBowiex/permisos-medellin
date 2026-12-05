@@ -4,7 +4,7 @@
 
 2. Operación para el Rol Propietario
 - Consultar requisitos: Revise en la sección informativa los documentos exigidos para licencias de construcción en Medellín (escrituras, certificado de tradición y libertad y planos).
--- Registrar nueva solicitud:
+- -- Registrar nueva solicitud:
   - Seleccione la opción para crear una nueva solicitud.
   - Ingrese los datos del predio (ej. dirección y matrícula inmobiliaria válida en Medellín).
   - Adjunte los soportes requeridos exclusivamente en formato PDF (máximo 25 MB por archivo).
